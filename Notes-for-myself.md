@@ -1,1 +1,1 @@
-[https://scotch.io/tutorials/scraping-the-web-with-node-js](https://scotch.io/tutorials/scraping-the-web-with-node-js)
+$("#[any CSS selector] a").text()
